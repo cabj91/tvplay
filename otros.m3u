@@ -1,16 +1,16 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",villareal
-https://khala.futvivosk.com/global/disney1/index.m3u8?ip=216.225.199.168&token=a52ac2f4cf7d9a0a70173882441d80bc5d903a1a-b4-1796791394-1796737394
+#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",united
+https://khala.futvivosk.com/global/espn7/index.m3u8?ip=216.225.199.168&token=3fec16307b62bf6075248c2eb0a08daaa5fa254e-6c-1796800183-1796746183
 
-#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",villareal 2
-https://khala.futvivosk.com/global/disney1/index.m3u8?ip=216.225.199.168&token=a52ac2f4cf7d9a0a70173882441d80bc5d903a1a-b4-1796791394-1796737394
+#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",united 2
+https://khala.futvivosk.com/global/espn2ar/index.m3u8?ip=216.225.199.168&token=8dfeae5c3589598dadb56c0ddadad7b132d4bc21-f6-1796800290-1796746290
 
-#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",espnpremium
-https://khala.futvivosk.com/global/espnpremium/index.m3u8?ip=216.225.199.168&token=cb191266f5512aced1fbba68c260f28cbb1b0d33-6b-1796638808-1796584808
+#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",city1
+https://khala.futvivosk.com/global/espn/index.m3u8?ip=216.225.199.168&token=6d4b4014fe59ea71d61a56c8b924b451ffd9a5c5-ca-1796800363-1796746363
 
-#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",chelsea
-https://khala.futlivehd.com/global/espn/index.m3u8?ip=216.225.199.168&token=fe85d72a8ecf5cda9c0214240900140a42ec5a3b-76-1793268352-1793214352
+#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",city2
+https://khala.futvivosk.com/global/espnar/index.m3u8?ip=216.225.199.168&token=fa6d96a8d636d2db77b21891b7b36269b2d4dc62-a0-1796800427-1796746427
 
 #EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",boca5
 https://9.ftlly.com/tycsports/mono.m3u8?token=a221df75d3b619f2aad3d7c23350160d738f537b-57-1790555720-1790537720
