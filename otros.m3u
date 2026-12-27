@@ -1,6 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",spiderman
-http://192.168.42.129:8888/extractor/video?host=Doodstream&d=https%3A%2F%2Fmy3cloud.com%2Fd%2F8gwhi61dciho&redirect_stream=true&api_password=mediaflow
+#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",united
 
 #EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",backrooms
 http://192.168.42.129:8888/extractor/video?host=Doodstream&d=https%3A%2F%2Fmy3cloud.com%2Fd%2Ffx4205mtycww&redirect_stream=true&api_password=mediaflow
