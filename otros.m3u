@@ -1,5 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",united
+#EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",uñcity
+https://s6.zicotv.cc/dazn-1/index.m3u8?token=cb6d5d9a182dacdf592cc8623a5e52608794d99a-1e0e653e7c0aafed9ed96b76cc62ec82-1798580358-
 
 #EXTINF:-1 tvg-logo="http://192.168.42.129:3128/logos/espn.png",backrooms
 http://192.168.42.129:8888/extractor/video?host=Doodstream&d=https%3A%2F%2Fmy3cloud.com%2Fd%2Ffx4205mtycww&redirect_stream=true&api_password=mediaflow
